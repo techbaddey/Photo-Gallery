@@ -1,0 +1,29 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.header, 
+.search-form, 
+.gallery, 
+.pagination {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.header, 
+.search-form, 
+.gallery, 
+.pagination {
+  margin-bottom: 1.5rem;
+}
+
+@media (max-width: 480px) {
+  .header, 
+  .search-form, 
+  .gallery, 
+  .pagination {
+    margin-bottom: 1rem;
+  }
+}
